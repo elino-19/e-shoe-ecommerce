@@ -1,46 +1,112 @@
-# e-Shoe: A Sample E-Commerce Website
+
+# e-Shoe | E-Commerce Website
 
 ## 📌 Project Overview
-**e-Shoe** is a sample e-commerce website that demonstrates how to use JSON as a data storage format and JavaScript to load data from a server. The project serves as a portfolio piece showcasing front-end web development skills using HTML, CSS, and JavaScript.
 
-## 🚀 Features
-- 🔹 Home page with featured products
-- 🔹 Shop page with a product listing
-- 🔹 Product detail page displaying individual product information
-- 🔹 Filtering functionality for products
-- 🔹 Add-to-cart and cart display functionality
-- 🔹 Placeholder pages for Kids and Women’s categories (currently displaying the same content as the Men’s or Shop page)
+e-Shoe is an interactive frontend e-commerce website built using HTML, CSS, JavaScript and JSON.
 
-## 🛠 Tech Stack
-- **Frontend:** HTML, CSS, JavaScript
-- **Data Storage:** JSON
-- **Backend:** None (JSON used as a static data source)
+The project demonstrates dynamic product rendering, data handling, interactive user interfaces and shopping cart functionality within an online footwear store.
 
-## 🔧 Installation & Setup
-To run this project locally, follow these steps:
-```bash
-# Clone the repository
-git clone https://github.com/your-username/e-shoe-ecommerce.git
+It was developed as a personal portfolio project to demonstrate practical web development and problem-solving skills.
 
-# Navigate to the project directory
-cd e-shoe-ecommerce
+## 🌐 Live Demo
 
-# Open index.html in a browser
-```
+[Launch e-Shoe Website](https://taupe-griffin-5fbac2.netlify.app/)
+
+## 🚀 Key Features
+
+- Homepage with featured products
+- Dynamic product listings loaded from JSON
+- Individual product detail pages
+- Product filtering functionality
+- Add-to-cart and shopping cart functionality
+- Navigation between product categories
+- Interactive user interface
+
+## 🛠 Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Styling and layout |
+| JavaScript | Application logic and interactivity |
+| JSON | Product data storage |
+| Netlify | Website hosting |
+| GitHub | Source code hosting |
 
 ## 📸 Screenshots
-![Screenshot 2025-02-21 172155](https://github.com/user-attachments/assets/831a813f-10e0-4e47-9f89-f9468cf4c61d)
 
-## 🔗 Live Demo
-[Live Demo] https://taupe-griffin-5fbac2.netlify.app/ 
+### Website Homepage
+
+![e-Shoe Homepage](https://github.com/user-attachments/assets/831a813f-10e0-4e47-9f89-f9468cf4c61d)
+
+## 🔧 Installation and Setup
+
+### Option 1: Live Demo
+
+Access the application directly through the hosted website:
+
+[Open e-Shoe](https://taupe-griffin-5fbac2.netlify.app/)
+
+### Option 2: Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/elino-19/e-shoe-ecommerce.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd e-shoe-ecommerce
+```
+
+Open the project using Visual Studio Code and run it with the Live Server extension.
+
+Alternatively, download the repository as a ZIP file, extract it and open it using a local web server.
+
+A local server is recommended because the application uses JavaScript to load JSON data.
+
+## 🎯 Skills Demonstrated
+
+- Frontend web development
+- JavaScript programming
+- DOM manipulation
+- JSON data handling
+- Dynamic content rendering
+- User interface design
+- Problem-solving
+- Website deployment
+
+## ⚠️ Current Limitations
+
+- The application is frontend-only.
+- Product data is stored in static JSON files.
+- No backend database or user authentication is implemented.
+- Women's and children's categories currently reuse existing product content.
+- Real payment processing is not implemented.
+
+## 🔮 Future Improvements
+
+- Implement backend and database integration.
+- Introduce secure user registration and authentication.
+- Develop a complete checkout system.
+- Expand women's and children's product categories.
+- Improve mobile responsiveness and accessibility.
+- Introduce automated testing.
 
 ## 🤝 Contributing
-This is a personal portfolio project, but feedback and suggestions are welcome! Feel free to fork the repo and submit pull requests.
 
-## 📬 Contact
-- LinkedIn: (https://www.linkedin.com/in/elias-estifanos/)
-- GitHub: (https://github.com/elino-19)
+This is a personal portfolio project. Feedback, suggestions and contributions are welcome.
+
+## 👤 Author
+
+**Elias Estifanos**
+
+- [LinkedIn](https://www.linkedin.com/in/elias-estifanos/)
+- [GitHub](https://github.com/elino-19)
 
 ## 📜 License
-This project is licensed under the MIT License - see the LICENSE file for details.
 
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
